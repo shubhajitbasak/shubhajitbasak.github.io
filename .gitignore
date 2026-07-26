@@ -2,3 +2,9 @@
 Gemfile.lock
 .git
 .idea
+.bundle
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
